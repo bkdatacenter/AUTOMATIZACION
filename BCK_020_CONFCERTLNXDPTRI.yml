@@ -13,6 +13,6 @@
   - debug: var=certri.stdout_lines
 
   - name: Configurar Certificado Data Protector Media Agent
-    command: /opt/omni/bin/omnicc -update_local_port 5555
+    command: /opt/omni/bin/omnicc -secure_comm -configure_exception prdpfwpmatri.previsora.col -overwrite -accept_host
     register: certrimat
   - debug: var=certrimat.stdout_lines
